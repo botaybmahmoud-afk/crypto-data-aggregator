@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-29T14:36:23.413Z",
+  "timestamp": "2026-11-29T15:31:39.845Z",
   "assetPair": "SOL/USDT",
-  "sourceA": "Coinbase",
+  "sourceA": "Binance",
   "sourceB": "OKX",
-  "liquidityGapPercent": "0.2732%",
-  "availableVolumeBTC": "11.45",
+  "liquidityGapPercent": "0.6919%",
+  "availableVolumeBTC": "5.20",
   "routingTargetWallet": "TNZbcszS2cxmfwgafe7BK1Wz1PuXJyDURb",
   "status": "READY_FOR_API_LIQUIDATION"
 }
