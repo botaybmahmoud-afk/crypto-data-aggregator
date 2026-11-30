@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-30T18:51:45.993Z",
+  "timestamp": "2026-11-30T19:56:22.468Z",
   "assetPair": "ETH/USDT",
-  "sourceA": "Binance",
-  "sourceB": "Coinbase",
-  "liquidityGapPercent": "0.2120%",
-  "availableVolumeBTC": "4.92",
+  "sourceA": "Coinbase",
+  "sourceB": "Binance",
+  "liquidityGapPercent": "0.5720%",
+  "availableVolumeBTC": "14.31",
   "routingTargetWallet": "TNZbcszS2cxmfwgafe7BK1Wz1PuXJyDURb",
   "status": "READY_FOR_API_LIQUIDATION"
 }
