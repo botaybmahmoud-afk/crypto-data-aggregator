@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-01T05:58:29.800Z",
+  "timestamp": "2026-12-01T08:15:39.927Z",
   "assetPair": "SOL/USDT",
-  "sourceA": "Coinbase",
+  "sourceA": "OKX",
   "sourceB": "Kraken",
-  "liquidityGapPercent": "0.3430%",
-  "availableVolumeBTC": "14.61",
+  "liquidityGapPercent": "0.5880%",
+  "availableVolumeBTC": "9.42",
   "routingTargetWallet": "TNZbcszS2cxmfwgafe7BK1Wz1PuXJyDURb",
   "status": "READY_FOR_API_LIQUIDATION"
 }
